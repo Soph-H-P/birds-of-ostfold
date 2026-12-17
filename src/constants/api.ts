@@ -1,6 +1,6 @@
-const API = 'https://bird-finder-norway-api.herokuapp.com/api';
-export const sendContactFormUrl =
-  'https://soph-web-dev.eu/bug-blog/wp-json/contact-form-7/v1/contact-forms/104/feedback';
+const API = 'https://birds-of-ostfold-api.onrender.com/api';
+// Handled by Netlify Forms, which picks up a POST to the site root.
+export const sendContactFormUrl = '/';
 
 export const accessTokenUrlEndpoint = '/auth/local';
 export const registerUrlEndpoint = '/auth/local/register';

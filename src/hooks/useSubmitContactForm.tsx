@@ -27,14 +27,17 @@ const useSubmitContactForm = (
 
   const submitForm = async (data: any) => {
     setIsSending(true);
-    const convertToFormData = (data: any) => {
-      const formData = new FormData();
-      Object.keys(data).forEach(key => formData.append(key, data[key]));
-      return formData;
+    const encodeForNetlify = (data: any) => {
+      const params = new URLSearchParams();
+      params.append('form-name', 'contact');
+      Object.keys(data).forEach(key => params.append(key, data[key]));
+      return params.toString();
     };
-    const body = convertToFormData(data);
+    const body = encodeForNetlify(data);
     try {
-      const response = await axios.post(sendContactFormUrl, body);
+      const response = await axios.post(sendContactFormUrl, body, {
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      });
       if (response.status === 200) {
         setMessageIsSent(true);
         form.resetFields();
