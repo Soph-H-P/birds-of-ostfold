@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  # Pinned: create-react-app 5 is happiest on an LTS release.
+  NODE_VERSION = "20"
