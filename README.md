@@ -3,7 +3,9 @@
 ![image](https://github.com/Noroff-FEU-Assignments/project-exam-2-Soph-H-P/blob/main/src/assets/site-preview.png?raw=true)
 
 
-[Link to live site](https://birds-of-ostfold.netlify.app/)
+[Link to live site](https://birdsofostfold.netlify.app/)
+
+[Backend repository](https://github.com/Soph-H-P/birds-of-ostfold-api)
 
 ## Description
 
@@ -35,7 +37,10 @@ I used the following tech stack:
 - [React.js](https://reactjs.org/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Styled components](https://styled-components.com/)
-- [Strapi backend](https://strapi.io/)
+- [Strapi backend](https://strapi.io/), with Postgres on Neon and images on Cloudinary
+
+Note: the API is hosted on a free instance that sleeps when idle, so the first
+request after a quiet spell can take up to a minute to answer.
 
 ## To run and install
 
